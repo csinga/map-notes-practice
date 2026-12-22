@@ -1,0 +1,5 @@
+.env
+data/raw/
+*.tif
+*.gpkg
+__pycache__/
